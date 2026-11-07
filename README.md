@@ -2,11 +2,13 @@
 
 [![CI](https://github.com/AdrianosEB/Wayfare/actions/workflows/ci.yml/badge.svg)](https://github.com/AdrianosEB/Wayfare/actions/workflows/ci.yml)
 
+Wayfare is a personal side project I am building to explore multi-agent systems and LLM tool use.
+
 Wayfare plans a trip from one sentence. Type something like "a relaxed 8-day beach trip in
 Greece in late August for two, around €2,500" and you get a costed, day-by-day itinerary that
 you can then adjust by chatting. The price breakdown stays visible the whole time.
 
-The longer pitch is in [docs/VISION.md](docs/VISION.md).
+The longer write-up of the idea is in [docs/VISION.md](docs/VISION.md).
 
 ## Repo layout
 
@@ -93,7 +95,7 @@ procedural).
 The web client has three parts:
 
 - A marketing landing page with a lot of photography and minimal navigation, meant to be
-  scrolled through: hero, how it works, trip types, pricing, past trips, testimonials, FAQ.
+  scrolled through: hero, how it works, trip types, pricing, example itineraries, FAQ.
 - A standalone `/pricing` page showing the cheapest trips.
 - The conversational planner: prompt, clarifying questions, streamed itinerary with budget,
   then refinement.
@@ -108,8 +110,8 @@ behind it, so guests can use everything. See [docs/AUTH_CONTRACT.md](docs/AUTH_C
 
 ### Agent orchestration
 
-[`packages/orchestrator`](packages/orchestrator/README.md) is the base for the travel-agency
-side of the product. A supervisor fans async agents out across combinations of flights, stays,
+[`packages/orchestrator`](packages/orchestrator/README.md) is the base for the trip-booking
+side of the app. A supervisor fans async agents out across combinations of flights, stays,
 and dates, and prunes branches that exceed the budget before expanding them. A verification
 layer then checks the findings against the source and re-prices the full itinerary. Only
 confirmed, bookable options at the low end of the range are shown.
@@ -153,3 +155,7 @@ scripts that train and fuse the adapter are in [`training/`](training/README.md)
 
 Real pricing providers behind the provider interface, then saved trips for logged-in users. See
 [docs/ROADMAP.md](docs/ROADMAP.md) and [docs/REQUIREMENTS.md](docs/REQUIREMENTS.md).
+
+## Disclaimer
+
+Wayfare is a personal, non-commercial project. It is not a registered business and does not sell or book travel.

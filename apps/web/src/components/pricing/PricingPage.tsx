@@ -7,7 +7,7 @@ import { Chip } from '@/components/Chip';
 import { Button } from '@/components/Button';
 import { images } from '@/lib/images';
 import { navigate, planHref } from '@/lib/router';
-import { BUDGET_TRIPS } from '@/lib/content';
+import { BUDGET_TRIPS, MARKETING } from '@/lib/content';
 import type { SampleTrip } from '@/lib/content';
 
 /**
@@ -59,6 +59,7 @@ function PricingHero() {
           The cheapest getaways worth taking right now: real destinations, low “from” prices,
           and a plan that adds up. Tap one to start tailoring it to your dates and budget.
         </p>
+        <p className="mt-3 text-sm text-ink-3">{MARKETING.pricingNote}</p>
       </div>
     </Section>
   );

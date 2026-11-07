@@ -92,6 +92,7 @@ export function SiteFooter() {
 
         <div className="mt-12 border-t border-border pt-6">
           <p className="text-sm text-ink-3">{MARKETING.footerSignoff}</p>
+          <p className="mt-2 text-xs text-ink-3">{MARKETING.disclaimer}</p>
         </div>
       </div>
     </footer>

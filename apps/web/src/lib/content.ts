@@ -13,6 +13,9 @@ export const MARKETING = {
   allInOne: 'Flights, stays, activities, and a running budget, all in one chat.',
   partnersCaption: 'Prices and booking via trusted partners.',
   footerSignoff: 'Made with 💙 by Wayfare.',
+  disclaimer:
+    'Wayfare is a personal, non-commercial project. It is not a registered business and does not sell or book travel.',
+  pricingNote: 'Prices shown are illustrative mock data for this demo.',
 } as const;
 
 /** Example prompts spanning the personas (shuffle on the hero; show all on the app empty state). */
@@ -658,39 +661,6 @@ export const VALUE_CARDS: ValueCardItem[] = [
 
 export const PARTNERS = ['Skyscanner', 'Booking.com', 'Viator', 'GetYourGuide'];
 export const PRESS = ['The Verge', 'Condé Nast', 'WIRED', 'TechCrunch', 'Lonely Planet'];
-
-export interface Testimonial {
-  quote: string;
-  author: string;
-  tripTaken: string;
-  rating: number;
-  /** image key for lib/images.ts (the destination they travelled to). */
-  imageKey: string;
-}
-
-export const TESTIMONIALS: Testimonial[] = [
-  {
-    quote: 'It planned our whole Greece trip in one chat: flights, a beachfront studio, and a budget that actually added up.',
-    author: 'Mara & Tom',
-    tripTaken: '8 days on Naxos',
-    rating: 5,
-    imageKey: 'naxos',
-  },
-  {
-    quote: 'I told it “max €600, sunny, just me” and it found a week I could afford. The price labels made me trust it.',
-    author: 'Devin O.',
-    tripTaken: 'Solo week in Valencia',
-    rating: 5,
-    imageKey: 'valencia',
-  },
-  {
-    quote: 'Travelling with two kids is usually a spreadsheet nightmare. This felt like texting a friend who happens to be great at logistics.',
-    author: 'The Okonkwo family',
-    tripTaken: 'Long weekend in Lisbon',
-    rating: 5,
-    imageKey: 'lisbon',
-  },
-];
 
 export interface FaqItem {
   q: string;

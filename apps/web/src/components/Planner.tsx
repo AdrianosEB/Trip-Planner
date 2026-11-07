@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { useSession } from '@/store/session';
-import { tripTypeByKey } from '@/lib/content';
+import { MARKETING, tripTypeByKey } from '@/lib/content';
 import { TopBar } from './TopBar';
 import { EmptyState } from './EmptyState';
 import { ChatThread } from './ChatThread';
@@ -48,6 +48,7 @@ export function Planner() {
       {!started ? (
         <main className="flex-1 overflow-y-auto">
           <EmptyState initialPrompt={initialPrompt} />
+          <Disclaimer />
         </main>
       ) : (
         <main className="min-h-0 flex-1">
@@ -75,6 +76,7 @@ export function Planner() {
                   </div>
                 </aside>
               </div>
+              <Disclaimer />
             </section>
           </div>
 
@@ -90,6 +92,7 @@ export function Planner() {
                   <RefineComposer />
                 </div>
               )}
+              <Disclaimer />
             </div>
           </div>
 
@@ -135,4 +138,8 @@ function PlanPlaceholder() {
       </p>
     </div>
   );
+}
+
+function Disclaimer() {
+  return <p className="px-4 py-6 text-center text-xs text-ink-3">{MARKETING.disclaimer}</p>;
 }

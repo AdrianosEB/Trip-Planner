@@ -4,7 +4,7 @@ import { Chip } from '@/components/Chip';
 import { images } from '@/lib/images';
 import { navigate, planHref } from '@/lib/router';
 import { revealItem } from '@/lib/motion';
-import { BUDGET_TRIPS } from '@/lib/content';
+import { BUDGET_TRIPS, MARKETING } from '@/lib/content';
 import type { SampleTrip } from '@/lib/content';
 import { Reveal, RevealGroup, Section, formatFrom } from './_shared';
 
@@ -23,6 +23,7 @@ export function LowPricing() {
             The cheapest getaways worth taking right now: real places, low “from” prices, a plan
             that adds up. Tap one to tailor it to your dates.
           </p>
+          <p className="mt-2 text-sm text-ink-3">{MARKETING.pricingNote}</p>
         </div>
         <a
           href="/pricing"

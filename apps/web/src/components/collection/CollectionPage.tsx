@@ -131,6 +131,7 @@ export function CollectionPage() {
             Footage and photography are real. Prices shown in the planner carry their source
             and date.
           </p>
+          <p>{MARKETING.disclaimer}</p>
         </div>
       </footer>
 

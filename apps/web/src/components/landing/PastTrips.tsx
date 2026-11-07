@@ -9,7 +9,7 @@ import type { PastTrip } from '@/lib/content';
 import { Reveal, RevealGroup, Section } from './_shared';
 
 /**
- * "Recently planned on Wayfare": example planned trips as inspiration and social proof.
+ * "Example itineraries": example planned trips as inspiration and social proof.
  * Curated content for now, to be replaced by saved per-user history when trip-saving lands
  * (see PAST_TRIPS in content.ts). Each card seeds the planner with a similar prompt.
  */
@@ -17,7 +17,7 @@ export function PastTrips() {
   return (
     <Section className="bg-surface">
       <Reveal className="max-w-xl">
-        <h2 className="font-display text-3xl font-semibold text-ink">Recently planned on Wayfare</h2>
+        <h2 className="font-display text-3xl font-semibold text-ink">Example itineraries</h2>
         <p className="mt-2 text-ink-2">
           Real-shaped trips other travellers put together. Tap to plan one like it.
         </p>

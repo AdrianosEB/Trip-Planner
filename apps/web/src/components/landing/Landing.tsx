@@ -7,14 +7,13 @@ import { TripTypeGrid } from './TripTypeGrid';
 import { LowPricing } from './LowPricing';
 import { PastTrips } from './PastTrips';
 import { PartnerLogoRow, PressStrip } from './LogoStrips';
-import { TestimonialCarousel } from './TestimonialCarousel';
 import { FAQAccordion } from './FAQAccordion';
 import { SiteFooter } from './SiteFooter';
 import { useScrollToHash } from '@/lib/router';
 
 /**
  * Marketing landing page (`/`), modeled on layla.ai. Sections, top to bottom: Hero → how it
- * works → trip types → budget trips → recently planned → social proof → FAQ. Copy, presets
+ * works → trip types → budget trips → example itineraries → FAQ. Copy, presets
  * and imagery come from lib/content.ts + lib/images.ts; routing via lib/router.ts.
  */
 export function Landing() {
@@ -32,7 +31,6 @@ export function Landing() {
         <PastTrips />
         <PartnerLogoRow />
         <PressStrip />
-        <TestimonialCarousel />
         <FAQAccordion />
       </main>
       <SiteFooter />
